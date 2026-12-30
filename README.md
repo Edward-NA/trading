@@ -8,7 +8,7 @@ Technical test Fullstack Developer. Laravel + MySQL + Bootstrap.
 - Belum dibuat: upload CSV/Excel, query SQL (1B), REST API, dashboard, fitur AI
 
 ## Menjalankan
-Kebutuhan: PHP 8.2+, Composer, MySQL/MariaDB.
+Kebutuhan: PHP 8.4.1+, Composer, MySQL/MariaDB.
 
 ```bash
 composer install
